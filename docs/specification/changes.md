@@ -21,6 +21,20 @@ This page records changes to the VIDS validator and specification that adopters 
 
     Then re-run the [validator](../validator/index.md) to confirm. Datasets that already conform need no changes.
 
+## LIDC-Hybrid-100 v1.0.0: known issues
+
+*Recorded 2026-12-04.*
+
+LIDC-Hybrid-100 v1.0.0 ([10.5281/zenodo.19582717](https://doi.org/10.5281/zenodo.19582717){target="_blank" rel="noopener"}) is retained unchanged. Two issues in its sidecar documentation are recorded here. Neither issue affects the validator result: the archived package satisfies the 21 machine-checkable requirements of the Full profile under validator 1.2.1, reproduced on 2026-12-04, because neither affected field is checked by the validator.
+
+**1. `DeIdentification.Tool` names a format converter.** All 100 imaging sidecars (`*_ct_img.json`) record `DeIdentification.Tool` as `dcm2niix (BIDS anonymize)`. dcm2niix converted the source DICOM files to NIfTI; it did not de-identify them, and this declaration must not be read as evidence of how the images were de-identified. The source images come from the LIDC-IDRI collection distributed by The Cancer Imaging Archive (TCIA), which de-identifies the images it hosts. The other fields in the same block (`Method`, `Date`, `VerifiedBy`) should be read according to their stated values; in particular, `Date` (2026-04-11) is not the date of the source de-identification. Under [MD-0007](https://github.com/vids-standard/vids-standard/blob/main/governance/MD-0007.md){target="_blank" rel="noopener"}, `DeIdentification.Tool` names only the tool of the de-identification act.
+
+**2. Duplicated nodule characteristic ratings.** All 89 segmentation sidecars (`*_ct_seg.json`, 224 nodules) record malignancy and texture ratings twice: as summaries in `Morphology.Malignancy_rating` and `Morphology.Texture_rating`, and with the per-reader values in `LIDC_Characteristics.Malignancy` and `LIDC_Characteristics.Texture`. The two never disagree: each `Morphology` value equals the corresponding `LIDC_Characteristics` mean, rounded to two decimal places. Use `LIDC_Characteristics`, which also carries the individual ratings.
+
+**No corrected version.** MD-0007 recorded that its correction to this dataset would be published as a new version under the concept DOI. The Steering Committee has since decided to retain v1.0.0 and document the issues here instead. A corrected version will be issued only if a material downstream consequence, a user requirement or new evidence warrants it.
+
+VIDS verifies that documentation is present and structured; it does not certify a dataset.
+
 ## Validator version history
 
 | Version | Released | Notes |

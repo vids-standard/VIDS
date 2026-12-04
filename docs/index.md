@@ -213,7 +213,7 @@ VIDS is complementary to existing standards — it fills the gap none of them co
 
 See VIDS applied to real imaging data. Each reference implementation is archived on Zenodo with a DOI, so you can run the validator yourself and compare results.
 
-- **LIDC-Hybrid-100**: 100 lung CT volumes with consensus nodule segmentations; 21 of 21 rules PASS under the Full profile.
+- **LIDC-Hybrid-100**: 100 lung CT volumes with consensus nodule segmentations; 21 of 21 rules PASS under the Full profile. [Known issues](specification/changes.md#lidc-hybrid-100-v100-known-issues).
 - **VIDS-Fundus 1.0 (IDRiD)**: the VIDS metadata layer for a public diabetic retinopathy fundus dataset.
 
 [See all reference implementations →](reference-implementations.md){ .md-button }
