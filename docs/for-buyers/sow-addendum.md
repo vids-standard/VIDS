@@ -186,7 +186,7 @@ The specification, validator, examples, and reference dataset are free. Princeto
 - [Compliance Profiles](https://vidsstandard.org/specification/profiles/) — POC vs Full comparison
 - [Validator on PyPI](https://pypi.org/project/vids-validator){target="_blank" rel="noopener"} — `pip install vids-validator`
 - [arXiv preprint (2604.17525)](https://arxiv.org/abs/2604.17525){target="_blank" rel="noopener"} — academic paper
-- [LIDC-Hybrid-100 reference dataset](https://doi.org/10.5281/zenodo.19582717){target="_blank" rel="noopener"} — a working example of a 21/21 PASS dataset
+- [LIDC-Hybrid-100 reference dataset](https://doi.org/10.5281/zenodo.19582717){target="_blank" rel="noopener"} — a working example of a 21/21 PASS dataset ([known issues](../specification/changes.md#lidc-hybrid-100-v100-known-issues))
 - [VIDS benchmarks](https://github.com/vids-standard/vids-benchmarks){target="_blank" rel="noopener"} — compliance scoring of major public datasets
 
 ---

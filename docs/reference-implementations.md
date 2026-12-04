@@ -6,6 +6,9 @@ Under [MD-0003](governance/decision-records.md), accepted in July 2026, a VIDS r
 
 ## LIDC-Hybrid-100 (lung CT)
 
+!!! note "Known issues"
+    Three documentation issues in v1.0.0, none affecting the validator result. [Read the errata](specification/changes.md#lidc-hybrid-100-v100-known-issues).
+
 - **What it is**: 100 lung CT volumes from LIDC-IDRI with consensus nodule segmentations derived from four-radiologist annotations, structured as a VIDS dataset
 - **Annotation type**: Segmentation
 - **Validator result**: 21 of 21 rules PASS under the Full profile, validator 1.2.1

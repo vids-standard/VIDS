@@ -56,6 +56,6 @@ For assessment requests or procurement-specific inquiries: [info@princetonmedica
 
 ## Reference materials
 
-**[LIDC-Hybrid-100 reference dataset](https://doi.org/10.5281/zenodo.19582717){target="_blank" rel="noopener"}** — 100 lung CT volumes with consensus segmentations from four radiologist reads, scored 21/21 on the VIDS Full profile. The publicly available worked example of what a VIDS-compliant dataset looks like. CC BY 4.0.
+**[LIDC-Hybrid-100 reference dataset](https://doi.org/10.5281/zenodo.19582717){target="_blank" rel="noopener"}** — 100 lung CT volumes with consensus segmentations from four radiologist reads, scored 21/21 on the VIDS Full profile ([known issues](../specification/changes.md#lidc-hybrid-100-v100-known-issues)). The publicly available worked example of what a VIDS-compliant dataset looks like. CC BY 4.0.
 
 **[VIDS arXiv preprint](https://arxiv.org/abs/2604.17525){target="_blank" rel="noopener"}** — "VIDS: A Verified Imaging Dataset Standard for Medical AI." Includes the published 22-dimension benchmark methodology, the analysis of four widely used public datasets, and the design rationale behind the validation profiles.
