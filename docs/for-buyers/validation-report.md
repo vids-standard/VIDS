@@ -49,7 +49,7 @@ A dataset conforms when it has zero FAIL rules at the selected profile. POC appl
 
 `Results` is abbreviated here. A real report carries one entry for each of the 21 rules at either profile. Under POC, six of those entries are reported as SKIP.
 
-This is the result for the [LIDC-Hybrid-100 reference dataset](https://doi.org/10.5281/zenodo.19582717){target="_blank" rel="noopener"}, which is publicly available. Two documentation issues in its v1.0.0 sidecars are recorded as known issues; neither affects this result. [Read the errata](../specification/changes.md#lidc-hybrid-100-v100-known-issues). You can reproduce it yourself:
+This is the result for the [LIDC-Hybrid-100 reference dataset](https://doi.org/10.5281/zenodo.19582717){target="_blank" rel="noopener"}, which is publicly available. Three documentation issues in its v1.0.0 files are recorded as known issues; none affects this result. [Read the errata](../specification/changes.md#lidc-hybrid-100-v100-known-issues). You can reproduce it yourself:
 
 ```bash
 pip install vids-validator
