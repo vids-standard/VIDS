@@ -10,9 +10,9 @@ Free to use, adapt, and redistribute under [CC BY 4.0](https://creativecommons.o
 
 ## The problem this solves
 
-Buyers of annotated medical imaging datasets currently have no objective, automatable way to verify what they paid for. Two datasets that look identical in a folder listing can differ substantially in annotation provenance, quality documentation, and downstream usability.
+Buyers of annotated medical imaging datasets currently have no objective, automatable way to check the documentation of what they paid for. Two datasets that look identical in a folder listing can differ substantially in annotation provenance, quality documentation, and downstream usability.
 
-Without an objective acceptance criterion, dataset quality is typically assessed after integration begins — when remediation is most expensive and timelines are already committed.
+Without an objective acceptance criterion, gaps in a dataset's documentation are typically found after integration begins, when remediation is most expensive and timelines are already committed.
 
 VIDS provides a machine-checkable acceptance standard. The reference validator runs on the delivered dataset and produces a binary pass/fail result. There is no subjective interpretation, no checklist exchange, no negotiation about what counts as documented.
 
