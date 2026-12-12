@@ -10,9 +10,9 @@ Free to use, adapt, and redistribute under [CC BY 4.0](https://creativecommons.o
 
 ## The problem this solves
 
-Buyers of annotated medical imaging datasets currently have no objective, automatable way to verify what they paid for. Two datasets that look identical in a folder listing can differ substantially in annotation provenance, quality documentation, and downstream usability.
+Buyers of annotated medical imaging datasets currently have no objective, automatable way to check the documentation of what they paid for. Two datasets that look identical in a folder listing can differ substantially in annotation provenance, quality documentation, and downstream usability.
 
-Without an objective acceptance criterion, dataset quality is typically assessed after integration begins — when remediation is most expensive and timelines are already committed.
+Without an objective acceptance criterion, gaps in a dataset's documentation are typically found after integration begins, when remediation is most expensive and timelines are already committed.
 
 VIDS provides a machine-checkable acceptance standard. The reference validator runs on the delivered dataset and produces a binary pass/fail result. There is no subjective interpretation, no checklist exchange, no negotiation about what counts as documented.
 
@@ -43,7 +43,7 @@ The clauses below may be used as-is, modified, or extracted individually. Bracke
 >
 > The compliance Profile required for delivery is: **[ POC / Full ]**.
 >
-> Conformance shall be determined exclusively by the open-source VIDS Reference Validator. A dataset is compliant if and only if the Reference Validator reports zero failed rules at the specified Profile.
+> Conformance shall be determined exclusively by the open-source VIDS Reference Validator. A dataset is compliant if and only if the Reference Validator reports zero failed rules at the specified Profile. WARN and SKIP results do not affect conformance unless the parties agree otherwise in writing.
 
 ### Clause 2 — Validation Report Delivery
 
