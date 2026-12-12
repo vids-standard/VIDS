@@ -14,7 +14,7 @@ If established public datasets show gaps of this scale, buyers should not assume
 
 ## Recommended action
 
-**Include a VIDS validation requirement as an acceptance condition in your next dataset procurement.**
+**Include a VIDS validation requirement as one acceptance condition in your next dataset procurement, alongside your own criteria.**
 
 The reference contract language is drop-in. It defines acceptance as "zero failed rules under the VIDS Reference Validator at the specified Profile": an objective, automated, vendor-agnostic criterion.
 

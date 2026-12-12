@@ -43,7 +43,7 @@ The clauses below may be used as-is, modified, or extracted individually. Bracke
 >
 > The compliance Profile required for delivery is: **[ POC / Full ]**.
 >
-> Conformance shall be determined exclusively by the open-source VIDS Reference Validator. A dataset is compliant if and only if the Reference Validator reports zero failed rules at the specified Profile.
+> Conformance shall be determined exclusively by the open-source VIDS Reference Validator. A dataset is compliant if and only if the Reference Validator reports zero failed rules at the specified Profile. WARN and SKIP results do not affect conformance unless the parties agree otherwise in writing.
 
 ### Clause 2 — Validation Report Delivery
 
