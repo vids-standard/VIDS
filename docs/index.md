@@ -232,7 +232,7 @@ Acquiring annotated imaging datasets from external vendors? VIDS provides the pr
 
 [**Reference Procurement Language**](for-buyers/sow-addendum.md) — drop-in contract clauses that make a VIDS PASS the acceptance condition for vendor deliveries. Free to use under CC BY 4.0.
 
-[**Dataset Documentation Assessment**](for-buyers/documentation-assessment.md) — a diagnostic review that measures documentation coverage in vendor samples or existing datasets, including datasets not yet structured for the validator. It does not determine VIDS conformance. Delivered within 72 hours.
+[**Dataset Documentation Assessment**](for-buyers/documentation-assessment.md) — a diagnostic review, using the open 22-dimension method, that measures documentation coverage in vendor samples or existing datasets, including datasets not yet structured for the validator. It does not determine VIDS conformance.
 
 [**Assessment Methodology**](for-buyers/assessment-methodology.md) — the 22 published dimensions used in documentation assessments, dimension by dimension.
 
