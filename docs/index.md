@@ -228,7 +228,7 @@ VIDS is maintained by a [Steering Committee](governance/steering-committee.md) a
 
 ## For Buyers of Medical Imaging Datasets
 
-Acquiring annotated imaging datasets from external vendors? VIDS provides the procurement infrastructure to make dataset quality verifiable before acceptance.
+Acquiring annotated imaging datasets from external vendors? VIDS provides the procurement infrastructure to make dataset documentation checkable before acceptance.
 
 [**Reference Procurement Language**](for-buyers/sow-addendum.md) — drop-in contract clauses that make a VIDS PASS the acceptance condition for vendor deliveries. Free to use under CC BY 4.0.
 
