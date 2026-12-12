@@ -17,6 +17,8 @@ The analysis is published as a preprint, and the per-dimension scores are in a p
 
 Four widely used public datasets document between a fifth and two fifths of what VIDS describes.
 
+These scores were assigned and adopted by the authors, who are founders of Princeton Medical Systems, and have yet to be independently replicated. The verification script below recomputes the totals from the published per-dimension scores; it does not repeat the scoring judgments.
+
 Provenance is the weakest category by a wide margin, averaging 0.38 out of 5 across the four. That is the category covering who made an annotation, with what tool, when, and under what review. It is also the category a downstream reader most needs when deciding whether to trust a label.
 
 The point is not that these datasets are poor. They are established, actively maintained and widely cited, which is why they were chosen: they are a demanding rather than a forgiving test of the claim that documentation is thin. What the scores show is the size of the gap between what these datasets record and what VIDS asks for.
@@ -60,8 +62,8 @@ The benchmark was applied by hand, to datasets that predate VIDS and were never 
 
 A benchmark percentage is a description. A validator result is a verdict. Only the second is a conformance claim, and only the specification defines what conformance means.
 
-## The same methodology in commercial assessments
+## The same methodology in documentation assessments
 
-Princeton Medical Systems applies these same dimensions and this same scale in [dataset documentation assessments](for-buyers/documentation-assessment.md). Because the same methodology is used, an assessment score can be compared directly with the published benchmark percentages.
+The same dimensions and the same scale are used in [dataset documentation assessments](for-buyers/documentation-assessment.md), which anyone can carry out. Because the methodology is the same, an assessment score can be compared directly with the published benchmark percentages, which carry the replication caveat above.
 
 The specification defines the requirements, the validator determines conformance, and this methodology measures documentation coverage for datasets that were never structured for VIDS in the first place.

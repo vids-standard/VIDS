@@ -67,7 +67,7 @@ Whether the dataset conforms is answered by running the validator. That answer i
 | **P4** | Annotation date |
 | **P5** | QC review documented |
 
-Provenance is consistently the weakest category. Across the four datasets in the published benchmark it averaged 0.38 out of 5. It is also the category a downstream reader most needs when deciding whether to rely on a label.
+Provenance is consistently the weakest category. Across the four datasets in the published benchmark it averaged 0.38 out of 5 (scores assigned and adopted by the authors; not yet independently replicated). It is also the category a downstream reader most needs when deciding whether to rely on a label.
 
 ### Quality
 
@@ -109,12 +109,12 @@ The dimensions and scoring are those published in:
 
 > Muthu, J. S. and Shalen, J. *VIDS: A Verified Imaging Dataset Standard for Medical AI.* arXiv:2604.17525.
 
-The per-dimension scores for the four benchmarked datasets, and a script that recomputes the totals from them, are in [vids-benchmarks](https://github.com/vids-standard/vids-benchmarks){target="_blank" rel="noopener"}.
+The per-dimension scores for the four benchmarked datasets were assigned and adopted by the authors and have yet to be independently replicated. They, and a script that recomputes the totals from them, are in [vids-benchmarks](https://github.com/vids-standard/vids-benchmarks){target="_blank" rel="noopener"}.
 
 The dimension definitions and per-dimension scores in `vids-benchmarks` are published under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/){target="_blank" rel="noopener"}, so anyone may apply the same criteria. That is the point of publishing them: an assessment can be checked rather than taken on trust, and a buyer or vendor can reach their own conclusion from the same definitions.
 
 ## Related
 
 - [Published Benchmark](../published-benchmark.md) — the same methodology applied to four public datasets
-- [Dataset Documentation Assessment](documentation-assessment.md) — the service that applies it
+- [Dataset Documentation Assessment](documentation-assessment.md): how to apply it in an assessment
 - [Validation Report](validation-report.md) — the validator output, which determines conformance

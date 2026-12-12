@@ -175,7 +175,7 @@ Out of scope for this document. Those concerns are between Buyer and Vendor and 
 
 **What does it cost?**
 
-The specification, validator, examples, and reference dataset are free. Princeton Medical Systems and other implementers offer paid services around VIDS — curation, documentation assessment, training — but those are optional. Using VIDS as a procurement standard does not require purchasing anything.
+The specification, validator, examples, and reference dataset are free. Some organizations, including Princeton Medical Systems, offer paid work around VIDS, but none of it is required. Using VIDS as a procurement standard does not require purchasing anything.
 
 ---
 
@@ -187,7 +187,7 @@ The specification, validator, examples, and reference dataset are free. Princeto
 - [Validator on PyPI](https://pypi.org/project/vids-validator){target="_blank" rel="noopener"} — `pip install vids-validator`
 - [arXiv preprint (2604.17525)](https://arxiv.org/abs/2604.17525){target="_blank" rel="noopener"} — academic paper
 - [LIDC-Hybrid-100 reference dataset](https://doi.org/10.5281/zenodo.19582717){target="_blank" rel="noopener"} — a working example of a 21/21 PASS dataset ([known issues](../specification/changes.md#lidc-hybrid-100-v100-known-issues))
-- [VIDS benchmarks](https://github.com/vids-standard/vids-benchmarks){target="_blank" rel="noopener"} — compliance scoring of major public datasets
+- [VIDS benchmarks](https://github.com/vids-standard/vids-benchmarks){target="_blank" rel="noopener"} : documentation coverage scores for four public datasets, assigned by the authors and not yet independently replicated
 
 ---
 

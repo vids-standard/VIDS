@@ -1,12 +1,12 @@
 # Dataset Documentation Assessment
 
-A dataset documentation assessment is a diagnostic review of a medical imaging dataset against the [published assessment methodology](assessment-methodology.md): the 22 dimensions and 1 / 0.5 / 0 scoring published in Muthu and Shalen (arXiv:2604.17525). It surfaces gaps across structure, imaging, annotation, provenance, quality, and ML readiness that might otherwise be discovered only after integration begins.
+A dataset documentation assessment is a diagnostic review of a medical imaging dataset against the [published assessment methodology](assessment-methodology.md): the 22 dimensions and 1 / 0.5 / 0 scoring published in Muthu and Shalen (arXiv:2604.17525). It surfaces gaps across structure, imaging, annotation, provenance, quality, and ML readiness that might otherwise be discovered only after integration begins. The method is open, so a buyer, a vendor or a third party can carry out an assessment.
 
 It is diagnostic, not determinative. An assessment explains what is missing and what it would take to close the gaps; it does not issue a conformance result.
 
 **Assessment scores describe documentation coverage. The validator determines conformance. Where they appear to disagree, the validator governs.**
 
-## When to request an assessment
+## When an assessment is useful
 
 Assessments are most useful in three scenarios:
 
@@ -31,34 +31,32 @@ Datasets are scored against the 22 published dimensions in six categories, descr
 
 Each dimension is scored 1.0, 0.5 or 0.0 using the published definitions. The total and per-dimension findings describe documentation coverage. The validator separately determines VIDS conformance.
 
-## What you receive
+## What an assessment report covers
 
-An assessment produces a structured report covering:
+A structured assessment report usually covers:
 
-- **Executive Summary** — the assessment score (X / 22) as documentation coverage, and the largest gaps in 1–2 lines each. A baseline validator result may also be included; for a dataset not yet structured for VIDS, that result establishes non-conformance and does not substitute for the gap analysis
-- **Documentation Coverage Breakdown** — per-category scores with notes on each dimension cluster
-- **Operational Implications** — concrete impact on the dataset's usability for the intended use
-- **Remediation Path** — the steps required to close the identified documentation gaps, with effort tier (low / moderate / significant) and primary dependency. Any validator failures are listed separately, since those are the ones that determine conformance
-- **Context** — how the identified gaps compare with the [published benchmark](../published-benchmark.md) of four public datasets. The same methodology applies to both, so the comparison is direct
+- **Executive summary:** the assessment score (X / 22) as documentation coverage, and the largest gaps in one or two lines each. A baseline validator result may also be included; for a dataset not yet structured for VIDS, that result establishes non-conformance and does not substitute for the gap analysis.
+- **Documentation coverage breakdown:** per-category scores with notes on each dimension cluster.
+- **Operational implications:** the concrete effect on the dataset's usability for the intended use.
+- **Remediation path:** the steps required to close the identified documentation gaps, with an effort tier (low, moderate or significant) and the primary dependency. Any validator failures are listed separately, since those are the ones that determine conformance.
+- **Context:** how the identified gaps compare with the [published benchmark](../published-benchmark.md) of four public datasets. The same methodology applies to both. The benchmark scores were assigned and adopted by the authors and have yet to be independently replicated.
 
-The validator's raw JSON output is included as an attachment for independent re-validation.
+The validator's raw JSON output should be attached so that anyone can re-validate independently.
 
-## Process
+## How to carry out an assessment
 
-1. **Submit the dataset or its directory description.** A few sample sidecar JSONs are typically sufficient if the full dataset cannot be transferred.
-2. **Specify the intended use** — prototyping, production, or regulatory submission. This determines the recommended Profile (POC or Full).
-3. **Receive the report within 72 hours.** Assessments are delivered within 72 hours of receiving the dataset and supporting documentation. Exceptionally large or unusually complex datasets may require a mutually agreed timeline.
+1. **Gather the dataset or its directory description.** A few sample sidecar JSON files are often enough if the full dataset cannot be examined.
+2. **Record the intended use:** prototyping, production, or regulatory submission. This determines the relevant profile (POC or Full).
+3. **Score each of the 22 dimensions** with the per-dimension definitions in [vids-benchmarks](https://github.com/vids-standard/vids-benchmarks){target="_blank" rel="noopener"}, and run the [Reference Validator](../validator/index.md) on any part of the dataset already in VIDS form.
 
-## Who performs an assessment
+## Who can carry out an assessment
 
-Princeton Medical Systems offers documentation assessment as a commercial service, using the VIDS Reference Validator and the published benchmark methodology. Both are open: the validator under Apache 2.0, and the published methodology and its per-dimension data under CC BY 4.0. Nothing in an assessment requires our involvement: a buyer or vendor can apply the same published criteria to the same inputs and compare their findings with ours.
+Anyone. The VIDS Reference Validator is open source under Apache 2.0, and the published methodology and its per-dimension data are under CC BY 4.0. Nothing in an assessment requires the involvement of Princeton Medical Systems, and two assessors can apply the same published criteria to the same inputs and compare their findings.
 
-What the service adds is time and interpretation, not authority.
-
-[Request an assessment](mailto:info@princetonmedicalsystems.com?subject=Dataset%20documentation%20assessment%20request){ .md-button .md-button--primary }
+Princeton Medical Systems maintains the standard. Its commercial work is separate from the standard, and no VIDS result depends on it. For commercial inquiries, contact [Princeton Medical Systems](https://www.princetonmedicalsystems.com/){target="_blank" rel="noopener"}.
 
 ## Related
 
-- [Assessment Methodology](assessment-methodology.md) — the 22 published dimensions used in assessments
-- [Validation Report](validation-report.md) — the validator output for any validation run, PASS or FAIL
-- [Reference Procurement Language](sow-addendum.md) — contract clauses that make VIDS PASS the acceptance condition
+- [Assessment Methodology](assessment-methodology.md): the 22 published dimensions used in assessments
+- [Validation Report](validation-report.md): the validator output for any validation run, PASS or FAIL
+- [Reference Procurement Language](sow-addendum.md): contract clauses that make VIDS PASS the acceptance condition
